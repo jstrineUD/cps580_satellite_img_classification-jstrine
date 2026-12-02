@@ -1,0 +1,236 @@
+{
+  "config": {
+    "SEED": 42,
+    "EPOCHS": 10,
+    "BATCH_SIZE": 32,
+    "LR": 0.0001,
+    "WEIGHT_DECAY": 0.05,
+    "IMG_SIZE": 128,
+    "PRETRAINED": true,
+    "SMOKE_TEST": false,
+    "DATA_DIR": "./data/processed/sharpen_1/",
+    "SPLITS_PATH": "./data/processed/splits.json"
+  },
+  "n_test": 4050,
+  "accuracy": 0.9883950617283951,
+  "macro_precision": 0.9881758859176356,
+  "macro_recall": 0.9882666666666665,
+  "macro_f1": 0.988206630782231,
+  "n_params": 27827818,
+  "train_time_s": 225.5397641658783,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "timm": "1.0.31"
+  },
+  "per_class": {
+    "AnnualCrop": {
+      "precision": 0.9755011135857461,
+      "recall": 0.9733333333333334,
+      "f1-score": 0.9744160177975528,
+      "support": 450.0
+    },
+    "Forest": {
+      "precision": 1.0,
+      "recall": 0.9977777777777778,
+      "f1-score": 0.9988876529477196,
+      "support": 450.0
+    },
+    "HerbaceousVegetation": {
+      "precision": 0.984375,
+      "recall": 0.98,
+      "f1-score": 0.9821826280623608,
+      "support": 450.0
+    },
+    "Highway": {
+      "precision": 0.9815303430079155,
+      "recall": 0.992,
+      "f1-score": 0.986737400530504,
+      "support": 375.0
+    },
+    "Industrial": {
+      "precision": 0.9946808510638298,
+      "recall": 0.9973333333333333,
+      "f1-score": 0.996005326231691,
+      "support": 375.0
+    },
+    "Pasture": {
+      "precision": 0.9899665551839465,
+      "recall": 0.9866666666666667,
+      "f1-score": 0.988313856427379,
+      "support": 300.0
+    },
+    "PermanentCrop": {
+      "precision": 0.9606299212598425,
+      "recall": 0.976,
+      "f1-score": 0.9682539682539683,
+      "support": 375.0
+    },
+    "Residential": {
+      "precision": 0.9977777777777778,
+      "recall": 0.9977777777777778,
+      "f1-score": 0.9977777777777778,
+      "support": 450.0
+    },
+    "River": {
+      "precision": 0.9972972972972973,
+      "recall": 0.984,
+      "f1-score": 0.9906040268456375,
+      "support": 375.0
+    },
+    "SeaLake": {
+      "precision": 1.0,
+      "recall": 0.9977777777777778,
+      "f1-score": 0.9988876529477196,
+      "support": 450.0
+    },
+    "accuracy": 0.9883950617283951,
+    "macro avg": {
+      "precision": 0.9881758859176356,
+      "recall": 0.9882666666666665,
+      "f1-score": 0.988206630782231,
+      "support": 4050.0
+    },
+    "weighted avg": {
+      "precision": 0.9884533635566918,
+      "recall": 0.9883950617283951,
+      "f1-score": 0.9884105446706909,
+      "support": 4050.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      438,
+      0,
+      1,
+      1,
+      0,
+      1,
+      9,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      449,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      441,
+      1,
+      0,
+      2,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      372,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      374,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      2,
+      0,
+      0,
+      296,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      3,
+      0,
+      0,
+      0,
+      366,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      449,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      369,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      449
+    ]
+  ],
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ]
+}

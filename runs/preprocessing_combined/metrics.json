@@ -1,0 +1,237 @@
+{
+  "config": {
+    "SEED": 42,
+    "EPOCHS": 10,
+    "BATCH_SIZE": 32,
+    "LR": 0.0001,
+    "WEIGHT_DECAY": 0.05,
+    "IMG_SIZE": 128,
+    "PRETRAINED": true,
+    "SMOKE_TEST": false,
+    "DATA_DIR": "./data/processed/combined_denoise_clahe/",
+    "ROTATION_AUGMENTATION": true,
+    "SPLITS_PATH": "./data/processed/splits.json"
+  },
+  "n_test": 4050,
+  "accuracy": 0.9898765432098765,
+  "macro_precision": 0.9896442871631779,
+  "macro_recall": 0.9894888888888888,
+  "macro_f1": 0.9895446799635981,
+  "n_params": 27827818,
+  "train_time_s": 230.70955896377563,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "timm": "1.0.31"
+  },
+  "per_class": {
+    "AnnualCrop": {
+      "precision": 0.9843400447427293,
+      "recall": 0.9777777777777777,
+      "f1-score": 0.9810479375696767,
+      "support": 450.0
+    },
+    "Forest": {
+      "precision": 1.0,
+      "recall": 0.9977777777777778,
+      "f1-score": 0.9988876529477196,
+      "support": 450.0
+    },
+    "HerbaceousVegetation": {
+      "precision": 0.9800443458980045,
+      "recall": 0.9822222222222222,
+      "f1-score": 0.9811320754716981,
+      "support": 450.0
+    },
+    "Highway": {
+      "precision": 0.9893333333333333,
+      "recall": 0.9893333333333333,
+      "f1-score": 0.9893333333333333,
+      "support": 375.0
+    },
+    "Industrial": {
+      "precision": 0.9946949602122016,
+      "recall": 1.0,
+      "f1-score": 0.9973404255319149,
+      "support": 375.0
+    },
+    "Pasture": {
+      "precision": 0.9898648648648649,
+      "recall": 0.9766666666666667,
+      "f1-score": 0.9832214765100671,
+      "support": 300.0
+    },
+    "PermanentCrop": {
+      "precision": 0.9635416666666666,
+      "recall": 0.9866666666666667,
+      "f1-score": 0.9749670619235836,
+      "support": 375.0
+    },
+    "Residential": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 450.0
+    },
+    "River": {
+      "precision": 0.9946236559139785,
+      "recall": 0.9866666666666667,
+      "f1-score": 0.9906291834002677,
+      "support": 375.0
+    },
+    "SeaLake": {
+      "precision": 1.0,
+      "recall": 0.9977777777777778,
+      "f1-score": 0.9988876529477196,
+      "support": 450.0
+    },
+    "accuracy": 0.9898765432098765,
+    "macro avg": {
+      "precision": 0.9896442871631779,
+      "recall": 0.9894888888888888,
+      "f1-score": 0.9895446799635981,
+      "support": 4050.0
+    },
+    "weighted avg": {
+      "precision": 0.9899395163691623,
+      "recall": 0.9898765432098765,
+      "f1-score": 0.9898882933445676,
+      "support": 4050.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      440,
+      0,
+      1,
+      0,
+      0,
+      1,
+      7,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      449,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      442,
+      1,
+      0,
+      1,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      371,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      375,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      5,
+      0,
+      0,
+      293,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      2,
+      0,
+      0,
+      0,
+      370,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      450,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      3,
+      0,
+      1,
+      0,
+      0,
+      370,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      449
+    ]
+  ],
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ]
+}

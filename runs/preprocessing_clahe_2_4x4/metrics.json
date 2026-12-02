@@ -1,0 +1,236 @@
+{
+  "config": {
+    "SEED": 42,
+    "EPOCHS": 10,
+    "BATCH_SIZE": 32,
+    "LR": 0.0001,
+    "WEIGHT_DECAY": 0.05,
+    "IMG_SIZE": 128,
+    "PRETRAINED": true,
+    "SMOKE_TEST": false,
+    "DATA_DIR": "./data/processed/clahe_2_4x4/",
+    "SPLITS_PATH": "./data/processed/splits.json"
+  },
+  "n_test": 4050,
+  "accuracy": 0.9881481481481481,
+  "macro_precision": 0.987910310014432,
+  "macro_recall": 0.9879333333333333,
+  "macro_f1": 0.9879135410084616,
+  "n_params": 27827818,
+  "train_time_s": 226.78999209403992,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "timm": "1.0.31"
+  },
+  "per_class": {
+    "AnnualCrop": {
+      "precision": 0.9734513274336283,
+      "recall": 0.9777777777777777,
+      "f1-score": 0.975609756097561,
+      "support": 450.0
+    },
+    "Forest": {
+      "precision": 1.0,
+      "recall": 0.9977777777777778,
+      "f1-score": 0.9988876529477196,
+      "support": 450.0
+    },
+    "HerbaceousVegetation": {
+      "precision": 0.9798657718120806,
+      "recall": 0.9733333333333334,
+      "f1-score": 0.9765886287625418,
+      "support": 450.0
+    },
+    "Highway": {
+      "precision": 0.9893617021276596,
+      "recall": 0.992,
+      "f1-score": 0.9906790945406125,
+      "support": 375.0
+    },
+    "Industrial": {
+      "precision": 0.9973404255319149,
+      "recall": 1.0,
+      "f1-score": 0.9986684420772304,
+      "support": 375.0
+    },
+    "Pasture": {
+      "precision": 0.9866220735785953,
+      "recall": 0.9833333333333333,
+      "f1-score": 0.9849749582637729,
+      "support": 300.0
+    },
+    "PermanentCrop": {
+      "precision": 0.9605263157894737,
+      "recall": 0.9733333333333334,
+      "f1-score": 0.9668874172185431,
+      "support": 375.0
+    },
+    "Residential": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 450.0
+    },
+    "River": {
+      "precision": 0.9919354838709677,
+      "recall": 0.984,
+      "f1-score": 0.9879518072289156,
+      "support": 375.0
+    },
+    "SeaLake": {
+      "precision": 1.0,
+      "recall": 0.9977777777777778,
+      "f1-score": 0.9988876529477196,
+      "support": 450.0
+    },
+    "accuracy": 0.9881481481481481,
+    "macro avg": {
+      "precision": 0.987910310014432,
+      "recall": 0.9879333333333333,
+      "f1-score": 0.9879135410084616,
+      "support": 4050.0
+    },
+    "weighted avg": {
+      "precision": 0.9881890838220132,
+      "recall": 0.9881481481481481,
+      "f1-score": 0.9881606626465713,
+      "support": 4050.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      440,
+      0,
+      1,
+      0,
+      0,
+      1,
+      7,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      449,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      438,
+      1,
+      0,
+      3,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      372,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      375,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      4,
+      0,
+      0,
+      295,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      3,
+      0,
+      0,
+      0,
+      365,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      450,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      369,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      449
+    ]
+  ],
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ]
+}

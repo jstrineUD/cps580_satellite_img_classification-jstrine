@@ -1,0 +1,39 @@
+# Python virtual environments
+venv/
+.venv/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Original dataset
+EuroSAT_RGB/
+
+# Processed datasets
+/data/processed/*
+
+# Preserve the shared split manifest
+!/data/processed/splits.json
+
+# Other generated preprocessing directories
+/processed/
+
+# Trained model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Compressed archives
+*.zip
+
+# Generated report figures
+report_figures/

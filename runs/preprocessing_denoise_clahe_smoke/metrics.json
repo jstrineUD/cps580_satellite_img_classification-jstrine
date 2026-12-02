@@ -1,0 +1,239 @@
+{
+  "config": {
+    "SEED": 42,
+    "EPOCHS": 1,
+    "BATCH_SIZE": 32,
+    "LR": 0.0001,
+    "WEIGHT_DECAY": 0.05,
+    "IMG_SIZE": 128,
+    "PRETRAINED": true,
+    "SMOKE_TEST": true,
+    "DATA_DIR": "C:\\Users\\strinejc\\Downloads\\cps580_satellite_img_classification-jstrine\\cps580_satellite_img_classification-jstrine\\data\\processed\\combined_denoise_clahe",
+    "ROTATION_AUGMENTATION": false,
+    "SPLITS_PATH": "C:\\Users\\strinejc\\Downloads\\cps580_satellite_img_classification-jstrine\\cps580_satellite_img_classification-jstrine\\data\\processed\\splits.json"
+  },
+  "evaluation_split": "validation",
+  "n_train": 18900,
+  "n_val": 768,
+  "accuracy": 0.1328125,
+  "macro_precision": 0.12412514771282343,
+  "macro_recall": 0.13797991761613862,
+  "macro_f1": 0.11519559521346634,
+  "n_params": 27827818,
+  "train_time_s": 6.030929803848267,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "timm": "1.0.31"
+  },
+  "per_class": {
+    "AnnualCrop": {
+      "precision": 0.13636363636363635,
+      "recall": 0.03488372093023256,
+      "f1-score": 0.05555555555555555,
+      "support": 86.0
+    },
+    "Forest": {
+      "precision": 0.12962962962962962,
+      "recall": 0.08333333333333333,
+      "f1-score": 0.10144927536231885,
+      "support": 84.0
+    },
+    "HerbaceousVegetation": {
+      "precision": 0.07692307692307693,
+      "recall": 0.0945945945945946,
+      "f1-score": 0.08484848484848485,
+      "support": 74.0
+    },
+    "Highway": {
+      "precision": 0.15714285714285714,
+      "recall": 0.36666666666666664,
+      "f1-score": 0.22,
+      "support": 60.0
+    },
+    "Industrial": {
+      "precision": 0.07142857142857142,
+      "recall": 0.028985507246376812,
+      "f1-score": 0.041237113402061855,
+      "support": 69.0
+    },
+    "Pasture": {
+      "precision": 0.10526315789473684,
+      "recall": 0.05555555555555555,
+      "f1-score": 0.07272727272727272,
+      "support": 72.0
+    },
+    "PermanentCrop": {
+      "precision": 0.16326530612244897,
+      "recall": 0.11267605633802817,
+      "f1-score": 0.13333333333333333,
+      "support": 71.0
+    },
+    "Residential": {
+      "precision": 0.1724137931034483,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.22727272727272727,
+      "support": 90.0
+    },
+    "River": {
+      "precision": 0.10687022900763359,
+      "recall": 0.21875,
+      "f1-score": 0.14358974358974358,
+      "support": 64.0
+    },
+    "SeaLake": {
+      "precision": 0.12195121951219512,
+      "recall": 0.05102040816326531,
+      "f1-score": 0.07194244604316546,
+      "support": 98.0
+    },
+    "accuracy": 0.1328125,
+    "macro avg": {
+      "precision": 0.12412514771282343,
+      "recall": 0.13797991761613862,
+      "f1-score": 0.11519559521346634,
+      "support": 768.0
+    },
+    "weighted avg": {
+      "precision": 0.1251882185113556,
+      "recall": 0.1328125,
+      "f1-score": 0.11330904254074514,
+      "support": 768.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      3,
+      7,
+      12,
+      11,
+      16,
+      9,
+      12,
+      14,
+      2,
+      0
+    ],
+    [
+      1,
+      7,
+      12,
+      21,
+      1,
+      1,
+      0,
+      18,
+      18,
+      5
+    ],
+    [
+      2,
+      1,
+      7,
+      26,
+      0,
+      0,
+      2,
+      21,
+      9,
+      6
+    ],
+    [
+      2,
+      0,
+      3,
+      22,
+      3,
+      4,
+      2,
+      11,
+      12,
+      1
+    ],
+    [
+      1,
+      1,
+      10,
+      5,
+      2,
+      1,
+      5,
+      7,
+      34,
+      3
+    ],
+    [
+      2,
+      1,
+      13,
+      9,
+      1,
+      4,
+      3,
+      19,
+      8,
+      12
+    ],
+    [
+      1,
+      4,
+      11,
+      9,
+      1,
+      8,
+      8,
+      19,
+      6,
+      4
+    ],
+    [
+      6,
+      1,
+      12,
+      7,
+      2,
+      2,
+      13,
+      30,
+      12,
+      5
+    ],
+    [
+      3,
+      3,
+      5,
+      21,
+      1,
+      4,
+      1,
+      12,
+      14,
+      0
+    ],
+    [
+      1,
+      29,
+      6,
+      9,
+      1,
+      5,
+      3,
+      23,
+      16,
+      5
+    ]
+  ],
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ]
+}
